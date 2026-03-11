@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector database
+db/
+
+# Huggingface cache
+.cache/
+
+# Environment
+venv/
+env/
+
+# OS files
+.DS_Store
